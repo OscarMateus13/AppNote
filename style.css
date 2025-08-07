@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    color: #333;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+}
+
+.oneContainer {
+    background: #ffffffcc;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.myContainer {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.myContainer2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.myButton {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    border: none;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.myButton:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.otherContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 300px;
+}
+
+.myInput {
+    width: 100%;
+    padding: 8px 30px 8px 40px;
+    border-radius: 25px;
+    border: 2px solid #f093fb;
+    font-size: 1rem;
+    transition: 0.3s ease;
+    background-color: #fff;
+    color: #444;
+}
+
+.myInput::placeholder {
+    color: #aaa;
+}
+
+.icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    color: #f093fb;
+}
+
+.icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.textareacontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.myTextArea {
+    width: 100%;
+    max-width: 500px;
+    height: 100px;
+    border-radius: 15px;
+    border: 2px solid #f5576c;
+    padding: 10px;
+    font-size: 1rem;
+    resize: none;
+    background-color: #fff;
+    color: #444;
+}
+
+.myTextArea::placeholder {
+    color: #bbb;
+}
+
+.saveButton {
+    background: linear-gradient(135deg, #42e695 0%, #3bb2b8 100%);
+    border: none;
+    padding: 10px 25px;
+    color: #fff;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.saveButton:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.taskContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.note {
+    background-color: #fff5f5;
+    border-left: 5px solid #f093fb;
+    padding: 15px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 280px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    color: #444;
+    font-size: 1rem;
+}
+
+.checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.custom-checkbox {
+    width: 16px;
+    height: 16px;
+    accent-color: #3bb2b8;
+    cursor: pointer;
+}
+
+.edit-button,
+.delete-button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.edit-button {
+    background: #f6c90e;
+    color: #333;
+}
+
+.edit-button:hover {
+    background: #e4b900;
+}
+
+.delete-button {
+    background: #ff6b6b;
+    color: white;
+}
+
+.delete-button:hover {
+    background: #e05050;
+}
